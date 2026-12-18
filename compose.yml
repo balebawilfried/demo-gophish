@@ -1,0 +1,41 @@
+# =========================================
+# Gophish - Pour les campagnes de phishing
+# =========================================
+
+services:
+  gophish:
+    image: gophish/gophish:0.12.1
+    container_name: gophish
+    restart: unless-stopped
+
+    volumes:
+      - ./config.json:/opt/gophish/config.json:ro
+      - ./data:/opt/gophish/data
+
+    ports:
+      - "3333:3333"
+      - "8080:8080"
+
+    #expose:
+      #- "3333"
+      #- "8080"
+
+    environment:
+      GOPHISH_INITIAL_ADMIN_PASSWORD: ${GOPHISH_INITIAL_ADMIN_PASSWORD}
+
+    #networks:
+      #- gophish-net
+
+    security_opt:
+      - no-new-privileges:true
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+#networks:
+  #gophish-net:
+    #name: gophish-net
+    #driver: bridge
