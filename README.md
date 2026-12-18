@@ -58,5 +58,44 @@ chmod 600 ./.env
 
 ### IV- CONFIGURATION DE GOPHISH POUR LA CAMPAGNE
 
-#### IV.1- 
+#### IV.1- Groupe d'utilisateurs pour la campagne
+La première des choses que nous faisons est de créer le(s) groupe(s) d'utilisateurs pour notre campagne de phishing. Les figures ci-dessous illustrent cette création et le résultat :
 
+<p align="center">
+  <img src="./images/Users_group.png" width="45%">
+  <img src="./images/Users_group1.png" width="45%">
+</p>
+
+#### IV.2- Template d'email
+C'est le modèle d'email que nous allons utiliser en fonction de la plateforme où l'utilisateur devra rebseigner des informations. Les figures ci-dessous illustrent cette création et le résultat :
+
+<p align="center">
+  <img src="./images/email_template.png" width="45%">
+  <img src="./images/email_template1.png" width="45%">
+</p>
+
+#### IV.3- Landing page
+Il s'agit de la page qui va nous aider à piéger notre utilisateur. Il peut s'agir de la page de login de google, facebook, youtube, ou une autre page peu importe. Les figures ci-dessous illustrent cette création et le résultat :
+
+<p align="center">
+  <img src="./images/Landing_pages.png" width="45%">
+  <img src="./images/Landing_pages1.png" width="45%">
+</p>
+
+En sélectionnant **Capture Submitted Data** on pourra capturer les données saisi dans le formulaire à l'exception du mot de passe, tous les autres champs seront sélectionnés. En sélectionnant **Capture Passwords** on pourra récupérer le mot de passe et ce dernier sera stocké dans la BD Gophish en clair. En définissant une url dans le champ **Redirect to:**, l'utilisateur sera redirigé vers cette page. Comme nous sommes dans le cadre d'une sensibilisation, nous pouvons créer une page d'information qui expliquera à l'utilisateur l'erreur qu'il vient de faire et le sensibilisera sur le phishing et les enjeux (qu'il doit faire attention et ne pas faire n'importe quoi). 
+
+#### IV.4- Sending Profiles
+Ici c'est pour créer un profile de messagerie (SMTP). Il faut que l'email de l'expétiteur soit pertinent par rapport à la campagne de phishing. Nous devons trouver un serveur de messagerie qui accepte que nous envoyons des mails avec des domaines différents (sinon nous pouvons acheter un domaine dans le cadre de la campagne de phishing). Les figures ci-dessous illustrent cette configuration et le résultat :
+
+<p align="center">
+  <img src="./images/email_template.png" width="45%">
+  <img src="./images/email_template1.png" width="45%">
+</p>
+
+#### IV.5- Campaigns
+Il s'agit de la page qui va nous aider à piéger notre utilisateur. Il peut s'agir de la page de login de google, facebook, youtube, ou une autre page peu importe. 
+
+<p align="center">
+  <img src="./images/email_template.png" width="45%">
+  <img src="./images/email_template1.png" width="45%">
+</p>
