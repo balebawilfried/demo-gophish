@@ -24,7 +24,7 @@ Bien que ce readme a pour but de donner des indications sur comment le reproduir
 Pour mettre en marche nos outils :
 1) Modifier l'adresse IP définit dans nos fichiers de configuration et remplacer par l'IP de votre server.
 
-2) Démarrage de n8n, Ollama
+2) Démarrage de Gophish
 ```powershell
 # Passer en mode superutilisateur
 - sudo -s
@@ -85,7 +85,7 @@ Il s'agit de la page qui va nous aider à piéger notre utilisateur. Il peut s'a
 En sélectionnant **Capture Submitted Data** on pourra capturer les données saisi dans le formulaire à l'exception du mot de passe, tous les autres champs seront sélectionnés. En sélectionnant **Capture Passwords** on pourra récupérer le mot de passe et ce dernier sera stocké dans la BD Gophish en clair. En définissant une url dans le champ **Redirect to:**, l'utilisateur sera redirigé vers cette page. Comme nous sommes dans le cadre d'une sensibilisation, nous pouvons créer une page d'information qui expliquera à l'utilisateur l'erreur qu'il vient de faire et le sensibilisera sur le phishing et les enjeux (qu'il doit faire attention et ne pas faire n'importe quoi). 
 
 #### IV.4- Sending Profiles
-Ici c'est pour créer un profile de messagerie (SMTP). Il faut que l'email de l'expétiteur soit pertinent par rapport à la campagne de phishing. Nous devons trouver un serveur de messagerie qui accepte que nous envoyons des mails avec des domaines différents (sinon nous pouvons acheter un domaine dans le cadre de la campagne de phishing). Les figures ci-dessous illustrent cette configuration et le résultat :
+Ici c'est pour créer un profile de messagerie (SMTP). Il faut que l'email de l'expétiteur (le champ **FROM**) soit pertinent par rapport à la campagne de phishing. Nous devons trouver un serveur de messagerie qui accepte que nous envoyons des mails avec des domaines différents (sinon nous pouvons acheter un domaine dans le cadre de la campagne de phishing). Les figures ci-dessous illustrent cette configuration et le résultat :
 
 <p align="center">
   <img src="./images/email_template.png" width="45%">
@@ -93,9 +93,12 @@ Ici c'est pour créer un profile de messagerie (SMTP). Il faut que l'email de l'
 </p>
 
 #### IV.5- Campaigns
-Il s'agit de la page qui va nous aider à piéger notre utilisateur. Il peut s'agir de la page de login de google, facebook, youtube, ou une autre page peu importe. 
+Tout ce qui précède sont des éléments qui permettent de créer une campagne de phishing. Car qui dit campagne dit envoie des mails dont serveur SMTP. Qui dit campagne, dit aussi modèle/template d'emails. Enfin que dit campagne dit aussi pages de leurres (Landing page) et groupes d'utilisateurs à qui ce leurre ou campagne est destiné. La captures suivantes présente le dernier réglage de notre campagne avant de cliquer sur **Envoyer ou Launch**. Si nous spécifions la date à *Launch Date* sans préciser de date à *Send Emails By (Optional)* alors tous les mails seront envoyés au même moment. Mais si nous voulons un découpage dans l'envoi, il va falloir préeciser la seconde date comme cela les messages seront envoyés progressivement à notre groupe d'utilisateurs.  
 
 <p align="center">
-  <img src="./images/email_template.png" width="45%">
-  <img src="./images/email_template1.png" width="45%">
+  <img src="./images/Campagne_phishing.png" width="100%">
 </p>
+
+### V- APPERCU DE LA CAMPAGNE ENCOURS 
+
+**NB : Rassurez-vous d'avoir des autorisations avant d'exécuter une campagne de phishing**
