@@ -96,9 +96,16 @@ Ici c'est pour créer un profile de messagerie (SMTP). Il faut que l'email de l'
 Tout ce qui précède sont des éléments qui permettent de créer une campagne de phishing. Car qui dit campagne dit envoie des mails dont serveur SMTP. Qui dit campagne, dit aussi modèle/template d'emails. Enfin que dit campagne dit aussi pages de leurres (Landing page) et groupes d'utilisateurs à qui ce leurre ou campagne est destiné. La captures suivantes présente le dernier réglage de notre campagne avant de cliquer sur **Envoyer ou Launch**. Si nous spécifions la date à *Launch Date* sans préciser de date à *Send Emails By (Optional)* alors tous les mails seront envoyés au même moment. Mais si nous voulons un découpage dans l'envoi, il va falloir préeciser la seconde date comme cela les messages seront envoyés progressivement à notre groupe d'utilisateurs.  
 
 <p align="center">
-  <img src="./images/Campagne_phishing.png" width="100%">
+  <img src="./images/Campagne_phishing.png" width="45%">
+  <img src="./images/Campagne_phishing1.png" width="45%">
 </p>
 
 ### V- APPERCU DE LA CAMPAGNE ENCOURS 
+Après avoir terminé la configuration de l'écosystème autour de la campagne et avoir cliqué sur **ok**, nous pouvons voir l'état d'avancement de notre campagne comme les images suivantes nous le présentes. 
+<p align="center">
+  <img src="./images/Dashboard_campagne.png" width="45%">
+  <img src="./images/Dashboard_campagne1.png" width="45%">
+</p>
 
-**NB : Rassurez-vous d'avoir des autorisations avant d'exécuter une campagne de phishing**
+
+<mark>**NB : Rassurez-vous d'avoir des autorisations avant d'exécuter une campagne de phishing**</mark>
