@@ -67,7 +67,7 @@ La première des choses que nous faisons est de créer le(s) groupe(s) d'utilisa
 </p>
 
 #### IV.2- Template d'email
-C'est le modèle d'email que nous allons utiliser en fonction de la plateforme où l'utilisateur devra rebseigner des informations. Les figures ci-dessous illustrent cette création et le résultat :
+C'est le modèle d'email que nous allons utiliser en fonction de la plateforme où l'utilisateur devra renseigner des informations. Les figures ci-dessous illustrent cette création et le résultat :
 
 <p align="center">
   <img src="./images/email_template.png" width="45%">
